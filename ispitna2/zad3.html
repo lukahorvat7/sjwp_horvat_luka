@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .zelena {
+      position: relative;
+      width: 1000px;
+      height: 500px;
+      background-color: rgb(87, 187, 220);
+    }
+
+    .plava {
+      height: 250px;
+      width: 1000px;
+      position: absolute;
+      background-color: green;
+      margin-top: 25%;
+    }
+
+    .bjela {
+      position: absolute;
+      width: 400px;
+      height: 500px;
+      clip-path: polygon(0% 0%,
+          100% 50%,
+          0% 100%);
+      background-color: white;
+    }
+
+    .zvijezda {
+      width: 100px;
+      height: 100px;
+      position: absolute;
+      background-color: red;
+      z-index: 10000;
+      margin-top: 20%;
+      margin-left: 7%;
+      clip-path: polygon(50% 0%,
+          61% 35%,
+          98% 35%,
+          68% 57%,
+          79% 91%,
+          50% 70%,
+          21% 91%,
+          32% 57%,
+          2% 35%,
+          39% 35%);
+
+    }
+  </style>
+</head>
+
+<body>
+  <div class="zelena">
+    <div class="plava"></div>
+    <div class="bjela"></div>
+    <div class="zvijezda"></div>
+  </div>
+
+</body>
+
+</html>
